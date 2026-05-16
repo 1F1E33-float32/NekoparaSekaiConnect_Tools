@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ASTC/ASTC.csproj" />
+  <Project Path="Downloader/Downloader.csproj" />
+</Solution>
